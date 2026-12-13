@@ -1,0 +1,98 @@
+:root {
+    font-family: system-ui, sans-serif;
+    color: #1d2927;
+    background: #f5f7f3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    place-items: center;
+}
+
+main {
+    width: min(360px, 100%);
+}
+
+h1 {
+    margin: 0 0 14px;
+    font-size: 1.5rem;
+    letter-spacing: -.03em;
+}
+
+.calculadora {
+    padding: 12px;
+    border-radius: 14px;
+    background: #1d2927;
+    box-shadow: 0 8px 20px #233c2b26;
+}
+
+.tela {
+    min-height: 84px;
+    margin-bottom: 9px;
+    padding: 6px 12px 9px;
+    border-radius: 7px;
+    background: #cde8ca;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#expressao {
+    min-height: 1.35em;
+    margin: 0;
+    color: #425846;
+    font-size: .85rem;
+}
+
+#visor {
+    font: 600 clamp(1.25rem, 6vw, 1.9rem) / 1.2 ui-monospace, monospace;
+}
+
+.teclas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 52px;
+    grid-auto-flow: dense;
+    gap: 8px;
+}
+
+button {
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: #f7faf5;
+    color: #1d2927;
+    font: 600 1.2rem system-ui, sans-serif;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #dce8d9;
+}
+
+button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.alto {
+    grid-row: span 2;
+}
+
+.largo {
+    grid-column: span 2;
+}
+
+.operador {
+    background: #dfecda;
+}
+
+.resultado {
+    background: #add8a8;
+}

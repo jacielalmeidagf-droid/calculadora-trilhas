@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calculadora.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Calculadora</h1>
+
+        <section class="calculadora" aria-label="Calculadora de quatro operações">
+            <div class="tela">
+                <p id="expressao"></p>
+                <output id="visor" aria-label="Resultado" aria-live="polite">0</output>
+            </div>
+
+            <div class="teclas" aria-label="Teclado da calculadora">
+                <button type="button" data-tecla="clear" aria-label="Limpar">C</button>
+                <button type="button" data-tecla="/" aria-label="Dividir">÷</button>
+                <button type="button" data-tecla="*" aria-label="Multiplicar">×</button>
+                <button type="button" data-tecla="-" aria-label="Subtrair">−</button>
+                <button type="button" data-tecla="7">7</button>
+                <button type="button" data-tecla="8">8</button>
+                <button type="button" data-tecla="9">9</button>
+                <button type="button" class="alto operador" data-tecla="+" aria-label="Somar">+</button>
+                <button type="button" data-tecla="4">4</button>
+                <button type="button" data-tecla="5">5</button>
+                <button type="button" data-tecla="6">6</button>
+                <button type="button" data-tecla="1">1</button>
+                <button type="button" data-tecla="2">2</button>
+                <button type="button" data-tecla="3">3</button>
+                <button type="button" class="alto resultado" data-tecla="=" aria-label="Calcular">=</button>
+                <button type="button" class="largo" data-tecla="0">0</button>
+                <button type="button" data-tecla="." aria-label="Separador decimal">,</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
