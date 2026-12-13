@@ -1,6 +1,6 @@
 # Calculadora
 
-[Abrir demonstração na Netlify](https://venerable-dango-989111.netlify.app/)
+[Abrir demonstração na Netlify](https://calculadora-jaciel.netlify.app/)
 
 Exercício de HTML, CSS e JavaScript do Programa Trilhas.
 
